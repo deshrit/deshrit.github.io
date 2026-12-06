@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://deshritbaral.com.np/feed.xml" rel="self" type="application/atom+xml" /><link href="https://deshritbaral.com.np/" rel="alternate" type="text/html" /><updated>2026-12-06T16:39:48+00:00</updated><id>https://deshritbaral.com.np/feed.xml</id><title type="html">Deshrit Baral</title><entry><title type="html">Neural Network From Scratch With NumPy</title><link href="https://deshritbaral.com.np/blog/2023/11/03/nn-numpy" rel="alternate" type="text/html" title="Neural Network From Scratch With NumPy" /><published>2023-11-03T00:00:00+00:00</published><updated>2023-11-03T00:00:00+00:00</updated><id>https://deshritbaral.com.np/blog/2023/11/03/nn-numpy</id><content type="html" xml:base="https://deshritbaral.com.np/blog/2023/11/03/nn-numpy"><![CDATA[<p>Neural networks often feel like magic—high-level libraries abstract away the math, GPUs 
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://deshritbaral.com.np/feed.xml" rel="self" type="application/atom+xml" /><link href="https://deshritbaral.com.np/" rel="alternate" type="text/html" /><updated>2026-12-06T18:05:43+00:00</updated><id>https://deshritbaral.com.np/feed.xml</id><title type="html">Deshrit Baral</title><entry><title type="html">Neural Network From Scratch With NumPy</title><link href="https://deshritbaral.com.np/blog/2023/11/03/nn-numpy" rel="alternate" type="text/html" title="Neural Network From Scratch With NumPy" /><published>2023-11-03T00:00:00+00:00</published><updated>2023-11-03T00:00:00+00:00</updated><id>https://deshritbaral.com.np/blog/2023/11/03/nn-numpy</id><content type="html" xml:base="https://deshritbaral.com.np/blog/2023/11/03/nn-numpy"><![CDATA[<p>Neural networks often feel like magic—high-level libraries abstract away the math, GPUs 
 crunch the numbers, and with a few lines of code, models start making predictions. 
 But beneath the convenience of frameworks like TensorFlow and PyTorch lies a 
 beautifully simple set of mathematical operations. In this blog, we’ll strip away the 
@@ -537,7 +537,7 @@ Epoch [10/10] Loss: 0.5752 Train Acc: 99.62%
 
 <p><img src="/assets/img/sample-pred.png" alt="sample-pred" /></p>
 
-<p>The images are slightly different in contrast due to normalization.</p>
+<p>The images are different in contrast due to normalization step added in the transforms.</p>
 
 <hr />
 
@@ -931,7 +931,7 @@ Enter 'q' to quit."""</span><span class="p">)</span>
 
 <p>To run the game:</p>
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python3 tic-tac-toe.py
-</code></pre></div></div>]]></content><author><name></name></author><category term="jekyll" /><category term="update" /><summary type="html"><![CDATA[Have you ever wondered how computers play games? And, surprising thing is they do win with best possible results? You may say yeah that is whole points of computer - to solve problems and do math, but shouldn’t there be some techniques because just having an oven and flour does not bake the bun itself.]]></summary></entry><entry><title type="html">Tuning a PID Controller</title><link href="https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller" rel="alternate" type="text/html" title="Tuning a PID Controller" /><published>2022-09-25T00:00:00+00:00</published><updated>2022-09-25T00:00:00+00:00</updated><id>https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller</id><content type="html" xml:base="https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller"><![CDATA[<p>If you’ve ever tried to control the speed of a motor, balance a robot, or maintain a 
+</code></pre></div></div>]]></content><author><name></name></author><category term="jekyll" /><category term="update" /><summary type="html"><![CDATA[Have you ever wondered how computers play games? And, surprising thing is they do win with best possible results? You may say yeah that is whole points of computer - to solve problems and do math, but shouldn’t there be some techniques because just having an oven and flour does not bake the bun itself.]]></summary></entry><entry><title type="html">Tuning a PID Controller for your Arduino Projects</title><link href="https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller" rel="alternate" type="text/html" title="Tuning a PID Controller for your Arduino Projects" /><published>2022-09-25T00:00:00+00:00</published><updated>2022-09-25T00:00:00+00:00</updated><id>https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller</id><content type="html" xml:base="https://deshritbaral.com.np/blog/2022/09/25/tuning-PID-controller"><![CDATA[<p>If you’ve ever tried to control the speed of a motor, balance a robot, or maintain a 
 stable temperature with an Arduino or any other micro-controller, chances are you’ve 
 come across something called a <strong>PID controller</strong>. At first, PID might look complicated 
 with all its math and jargon—but its actually a simple concept! Today, I will 
@@ -1056,7 +1056,7 @@ current <code class="language-plaintext highlighter-rouge">error</code>.</p>
 
 <hr />
 
-<h2 id="other-important-points">Other Important Points</h2>
+<h2 id="important-points">Important Points</h2>
 
 <ol>
   <li>
