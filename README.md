@@ -1,7 +1,7 @@
 This is Deshrit's portfolio website. Check it out at [https://deshritbaral.com.np](https://deshritbaral.com.np)
 
 
-Developement workflow:
+Development workflow:
 
 ```bash
 git checkout master
