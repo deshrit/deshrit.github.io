@@ -1,0 +1,23 @@
+- title: Snake Game Arduino
+  description: >
+    A legacy snake game implementation with Arduino nano and SSD1306 display module.
+  image: "images/projects/snake-game.png"
+  image_alt: Snake Game Arduino
+  links:
+    - label: code
+      url: "https://github.com/deshrit/snake_game_arduino"
+    - label: demo
+      url: "https://www.youtube.com/shorts/5A0HsLjOQTo"
+
+- title: Self-Balancing Robot
+  description: >
+    Designed and implementation of a self-balancing robot using ESP32,
+    MPU6050 and PID-based feedback control.
+  image: "/images/projects/self-balancing-robot.png"
+  image_alt: "Self-balancing robot"
+  links:
+    - label: code
+      url: "https://github.com/deshrit/self-balancing-robot"
+    
+    - label: demo
+      url: "https://www.youtube.com/shorts/ST1ROw0RA6I"

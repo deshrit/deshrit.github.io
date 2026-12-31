@@ -1,0 +1,9 @@
+<div class="project-list">
+
+  {% for project in site.data.projects %}
+
+    {% include projects/item.html project=project %}
+
+  {% endfor %}
+
+</div>
