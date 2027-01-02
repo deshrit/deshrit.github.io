@@ -201,7 +201,7 @@ for i in range(VIZ_BATCH):
     axes[i].set_title(viz_dataset.classes[label_batch[i].item()])
 ```
 
-![sample-data](/assets/img/sample-data.png)
+![sample-data](/images/blog/transfer-learning/sample-data.png)
 
 
 
@@ -224,7 +224,7 @@ model = model.to(device)
 These are the layers of VGG16 network. And, its last classification layer has 1000
 neurons for the categories of [ImageNet](https://www.image-net.org/) challenge.
 
-![vgg16-layers](/assets/img/vgg16-layers.png)
+![vgg16-layers](/images/blog/transfer-learning/vgg16-layers.png)
 
 _Source: https://arxiv.org/pdf/1409.1556_
 
@@ -367,7 +367,7 @@ for i in range(4):
     axes[i].set_title(dataset.classes[pred_batch[i].item()], color = "green" if label_batch[i] == pred_batch[i] else "red")
 ```
 
-![sample-pred](/assets/img/sample-pred.png)
+![sample-pred](/images/blog/transfer-learning/sample-pred.png)
 
 The images are different in contrast due to normalization step added in the transforms.
 
